@@ -1,0 +1,9 @@
+Manufacturer=Molex
+PartNumber=1040310811
+PartCategory=Connector
+PackageCategory=Other
+PinCount=14
+Version=2.2
+Released=2022-03-31 21:33:00
+Downloaded=2026-10-11 21:10:10
+3D=Y
