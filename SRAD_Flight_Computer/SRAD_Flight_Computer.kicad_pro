@@ -657,17 +657,37 @@
     "top_level_sheets": [
       {
         "filename": "SRAD_Flight_Computer.kicad_sch",
-        "name": "Root",
+        "name": "TOP",
         "uuid": "182f0517-0485-456d-8a9e-c90e070dbbb9"
       }
     ],
-    "used_designators": "U1-3,IC1",
+    "used_designators": "U1-3,R1-15,J1-2,IC1-2,L1,#PWR1-36,C1-26,FB1,TP1,Y1",
     "variants": []
   },
   "sheets": [
     [
       "182f0517-0485-456d-8a9e-c90e070dbbb9",
-      "Root"
+      "TOP"
+    ],
+    [
+      "b33d6837-98d1-4c0c-b7da-231021990d87",
+      "POWER"
+    ],
+    [
+      "e56768db-e262-4279-bbb0-804a706930b7",
+      "MCU"
+    ],
+    [
+      "c653841c-f054-41b2-8b34-452f29201453",
+      "SENSORS"
+    ],
+    [
+      "eba6c82f-0698-4057-b549-01a0986470e1",
+      "STORAGE_USB"
+    ],
+    [
+      "5af311bf-a196-46a6-956e-9d17f1337d5a",
+      "CAN_IO"
     ]
   ],
   "text_variables": {},
