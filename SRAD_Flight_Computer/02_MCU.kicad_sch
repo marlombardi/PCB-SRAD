@@ -4130,6 +4130,26 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 87.63) (xy 156.21 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46a93ff3-4d03-4ce6-ae68-4375cadb57e7")
+	)
+	(wire
+		(pts
+			(xy 154.94 52.07) (xy 156.21 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "471afca4-ef73-431d-858e-d423b79c7814")
+	)
+	(wire
+		(pts
 			(xy 171.45 22.86) (xy 182.88 22.86)
 		)
 		(stroke
@@ -4167,6 +4187,16 @@
 			(type default)
 		)
 		(uuid "58363e67-b84d-42f9-844d-ab7cae97678c")
+	)
+	(wire
+		(pts
+			(xy 154.94 90.17) (xy 156.21 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63424ed0-2608-4240-a71a-459c8419ec1e")
 	)
 	(wire
 		(pts
@@ -4250,6 +4280,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 59.69) (xy 156.21 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7297e35e-bb6a-4c91-817c-7eeea310f85c")
+	)
+	(wire
+		(pts
 			(xy 256.54 29.21) (xy 256.54 34.29)
 		)
 		(stroke
@@ -4330,6 +4370,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 85.09) (xy 156.21 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b6239d9-5bc0-4320-bd1d-15d9e2895cb7")
+	)
+	(wire
+		(pts
 			(xy 182.88 22.86) (xy 194.31 22.86)
 		)
 		(stroke
@@ -4400,6 +4450,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 102.87) (xy 156.21 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a474b04d-1edb-43e8-8067-31b6079ff98d")
+	)
+	(wire
+		(pts
 			(xy 92.71 26.67) (xy 92.71 29.21)
 		)
 		(stroke
@@ -4407,6 +4467,26 @@
 			(type default)
 		)
 		(uuid "a893b116-8ef3-41af-a15b-82abe5cdbaac")
+	)
+	(wire
+		(pts
+			(xy 154.94 54.61) (xy 156.21 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae216545-2cd9-4097-adca-9b48979bf007")
+	)
+	(wire
+		(pts
+			(xy 154.94 100.33) (xy 156.21 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b26afe52-86cf-432c-b8c9-fd0296401d0b")
 	)
 	(wire
 		(pts
@@ -4610,6 +4690,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 57.15) (xy 156.21 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2c19a56-6d41-47b9-bb6b-a88dae8f296f")
+	)
+	(wire
+		(pts
 			(xy 123.19 31.75) (xy 124.46 31.75)
 		)
 		(stroke
@@ -4768,6 +4858,26 @@
 		)
 		(uuid "3a8acd0a-7311-45a8-affc-ed79254723df")
 	)
+	(label "IMU_ODR"
+		(at 156.21 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3fbbd2a5-ca8d-42e8-a480-f240ff5450c0")
+	)
+	(label "IMU_MOSI"
+		(at 156.21 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "41a95458-0402-402a-8633-a713dd82a4e7")
+	)
 	(label "+3V3"
 		(at 27.94 21.59 0)
 		(effects
@@ -4798,6 +4908,26 @@
 		)
 		(uuid "725d254d-9537-4ba1-8d27-fd5f5e79754a")
 	)
+	(label "IMU_MISO"
+		(at 156.21 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "74c90286-87e7-42b9-a944-14e6c71f7764")
+	)
+	(label "I2C_SDA"
+		(at 156.21 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7595451f-c3be-494a-bac5-302f2cb87888")
+	)
 	(label "VDDA"
 		(at 236.22 29.21 0)
 		(effects
@@ -4807,6 +4937,16 @@
 			(justify left bottom)
 		)
 		(uuid "78621dc8-9452-4c26-a2f2-5b3758ade714")
+	)
+	(label "IMU_MCS"
+		(at 156.21 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7e30a1be-10aa-4702-97bb-c4b9000a12eb")
 	)
 	(label "SWCLK"
 		(at 40.64 34.29 0)
@@ -4847,6 +4987,16 @@
 			(justify left bottom)
 		)
 		(uuid "9707b97b-9b3a-4161-a052-4bae3d9a56f1")
+	)
+	(label "IMU_SCLK"
+		(at 156.21 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a28ef445-64eb-4ae4-8501-e9a52ceb32ec")
 	)
 	(label "Vref+"
 		(at 218.44 45.72 0)
@@ -4908,6 +5058,16 @@
 		)
 		(uuid "e4aec487-242f-4619-9fdd-9ca21eba9ce9")
 	)
+	(label "MAG_DRDY"
+		(at 156.21 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e4c5cf7c-49cb-4cd3-890f-8ee4098c2c25")
+	)
 	(label "+3V3"
 		(at 123.19 26.67 0)
 		(effects
@@ -4928,6 +5088,16 @@
 		)
 		(uuid "e905799b-9aa1-4d8c-a0ff-524ed5d05da1")
 	)
+	(label "I2C_SCL"
+		(at 156.21 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ecce6bfa-2ede-45ec-a3b3-be3432c28e76")
+	)
 	(label "V_CAP"
 		(at 86.36 152.4 0)
 		(effects
@@ -4937,6 +5107,16 @@
 			(justify left bottom)
 		)
 		(uuid "f1cff909-d209-4648-a6e3-4ed5ec3ce1e3")
+	)
+	(label "IMU_RESETN"
+		(at 156.21 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f2ff46e5-c3f9-406f-b5d8-9f537ab99ca2")
 	)
 	(label "+3V3"
 		(at 256.54 19.05 0)
