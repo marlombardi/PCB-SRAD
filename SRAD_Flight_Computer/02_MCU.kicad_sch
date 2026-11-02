@@ -4958,15 +4958,15 @@
 		)
 		(uuid "03756b98-38ec-4199-84aa-4e411f480c5c")
 	)
-	(label "CMD_SD"
-		(at 156.21 120.65 0)
+	(label "SWCLK"
+		(at 156.21 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "045e2723-b4bc-45f0-bc12-f5903a2be2d6")
+		(uuid "06d05cd1-2bda-4665-8d18-1b05e9d85218")
 	)
 	(label "+3V3"
 		(at 198.12 34.29 0)
@@ -4988,16 +4988,6 @@
 		)
 		(uuid "09d700bf-4d5e-4ed1-a4fa-b2fcb0cd4dea")
 	)
-	(label "CARD_DETECT"
-		(at 156.21 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "169bc248-659a-4845-9276-44ba20fb3480")
-	)
 	(label "+3V3"
 		(at 16.51 113.03 0)
 		(effects
@@ -5007,6 +4997,16 @@
 			(justify left bottom)
 		)
 		(uuid "1b4ebfd0-e271-420a-b1d6-49c033ccc32c")
+	)
+	(label "SWDIO"
+		(at 156.21 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1f0f0e30-4e0b-437a-a8f4-6e96f040ad78")
 	)
 	(label "Vref+"
 		(at 87.63 52.07 0)
@@ -5019,66 +5019,6 @@
 		(uuid "313b39ab-5b1b-4d29-9642-b081c5ac2a82")
 	)
 	(label "+3V3"
-		(at 26.67 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3a8acd0a-7311-45a8-affc-ed79254723df")
-	)
-	(label "CLK_SD"
-		(at 156.21 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3bb60084-0dab-49a6-ade5-ac3f6e4444f1")
-	)
-	(label "IMU_ODR"
-		(at 156.21 85.09 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3fbbd2a5-ca8d-42e8-a480-f240ff5450c0")
-	)
-	(label "IMU_MOSI"
-		(at 156.21 59.69 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "41a95458-0402-402a-8633-a713dd82a4e7")
-	)
-	(label "CLK_NAND"
-		(at 167.64 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "453f0e7c-1fa1-400d-8b5c-9b4369f75015")
-	)
-	(label "DAT0_SD"
-		(at 156.21 118.11 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "52da28c9-6b33-497c-b2f6-c0aa308e18ff")
-	)
-	(label "+3V3"
 		(at 27.94 21.59 0)
 		(effects
 			(font
@@ -5087,16 +5027,6 @@
 			(justify left bottom)
 		)
 		(uuid "6b4898b7-db19-4bad-9ebc-ea780dd79446")
-	)
-	(label "D2_NAND"
-		(at 156.21 151.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6d792a8c-606d-457e-bc51-2857bdb82046")
 	)
 	(label "+3V3"
 		(at 149.86 15.24 0)
@@ -5108,46 +5038,6 @@
 		)
 		(uuid "70a5a149-373a-48f2-bb2d-5ad374a650ed")
 	)
-	(label "D0_NAND"
-		(at 156.21 146.05 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "71911794-1c2c-4883-8592-befc0944f380")
-	)
-	(label "SWCLK"
-		(at 156.21 77.47 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "725d254d-9537-4ba1-8d27-fd5f5e79754a")
-	)
-	(label "IMU_MISO"
-		(at 156.21 57.15 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "74c90286-87e7-42b9-a944-14e6c71f7764")
-	)
-	(label "I2C_SDA"
-		(at 156.21 102.87 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7595451f-c3be-494a-bac5-302f2cb87888")
-	)
 	(label "VDDA"
 		(at 236.22 29.21 0)
 		(effects
@@ -5157,26 +5047,6 @@
 			(justify left bottom)
 		)
 		(uuid "78621dc8-9452-4c26-a2f2-5b3758ade714")
-	)
-	(label "IMU_MCS"
-		(at 156.21 52.07 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7e30a1be-10aa-4702-97bb-c4b9000a12eb")
-	)
-	(label "RXD_CANFD"
-		(at 92.71 107.95 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8a531c1c-4125-4942-870d-75cfc5698295")
 	)
 	(label "SWCLK"
 		(at 40.64 34.29 0)
@@ -5198,16 +5068,6 @@
 		)
 		(uuid "907c0d93-b0da-4337-b56f-0ee991c1e964")
 	)
-	(label "CMD_NAND"
-		(at 92.71 113.03 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "911c13b2-e612-4f2e-8151-1cdb1b237a35")
-	)
 	(label "VDDA"
 		(at 132.08 30.48 90)
 		(effects
@@ -5218,16 +5078,6 @@
 		)
 		(uuid "92106f2b-271f-44d2-9127-7d7401553377")
 	)
-	(label "D1_NAND"
-		(at 156.21 148.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "96480357-13cb-441b-bc13-2aec56d3cbe5")
-	)
 	(label "SWDIO"
 		(at 40.64 36.83 0)
 		(effects
@@ -5237,46 +5087,6 @@
 			(justify left bottom)
 		)
 		(uuid "9707b97b-9b3a-4161-a052-4bae3d9a56f1")
-	)
-	(label "D3_NAND"
-		(at 156.21 153.67 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "995c73f7-84b9-465c-92f3-08396f4dfe57")
-	)
-	(label "TXD_CANFD"
-		(at 92.71 110.49 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9dca1b77-134b-48cd-87a2-c5b90260b0a6")
-	)
-	(label "DAT3_SD"
-		(at 156.21 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9e7d4357-ad16-4e7a-81e9-b89a28415044")
-	)
-	(label "IMU_SCLK"
-		(at 156.21 54.61 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a28ef445-64eb-4ae4-8501-e9a52ceb32ec")
 	)
 	(label "Vref+"
 		(at 218.44 45.72 0)
@@ -5298,16 +5108,6 @@
 		)
 		(uuid "c1600e88-3546-49b9-89b9-35359d1e2dbf")
 	)
-	(label "STB_CANFD"
-		(at 92.71 115.57 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c8bb46e1-5815-447d-8c09-4e1afd37d05c")
-	)
 	(label "OE_CLK"
 		(at 34.29 125.73 180)
 		(effects
@@ -5328,16 +5128,6 @@
 		)
 		(uuid "d01a29be-2bd6-4ee3-942e-72e8f5cba3ec")
 	)
-	(label "SWDIO"
-		(at 156.21 74.93 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d45071a5-34fb-4c29-8764-d2c3cb6958c3")
-	)
 	(label "CLK"
 		(at 53.34 125.73 0)
 		(effects
@@ -5347,16 +5137,6 @@
 			(justify left bottom)
 		)
 		(uuid "e4aec487-242f-4619-9fdd-9ca21eba9ce9")
-	)
-	(label "MAG_DRDY"
-		(at 156.21 87.63 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e4c5cf7c-49cb-4cd3-890f-8ee4098c2c25")
 	)
 	(label "+3V3"
 		(at 123.19 26.67 0)
@@ -5378,16 +5158,6 @@
 		)
 		(uuid "e905799b-9aa1-4d8c-a0ff-524ed5d05da1")
 	)
-	(label "I2C_SCL"
-		(at 156.21 100.33 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ecce6bfa-2ede-45ec-a3b3-be3432c28e76")
-	)
 	(label "V_CAP"
 		(at 86.36 152.4 0)
 		(effects
@@ -5398,16 +5168,6 @@
 		)
 		(uuid "f1cff909-d209-4648-a6e3-4ed5ec3ce1e3")
 	)
-	(label "IMU_RESETN"
-		(at 156.21 90.17 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f2ff46e5-c3f9-406f-b5d8-9f537ab99ca2")
-	)
 	(label "+3V3"
 		(at 256.54 19.05 0)
 		(effects
@@ -5417,6 +5177,582 @@
 			(justify left bottom)
 		)
 		(uuid "f98923da-0fdd-4186-b9f0-03e6826f240c")
+	)
+	(global_label "STB_CANFD"
+		(shape input)
+		(at 92.71 115.57 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "08c3c1a2-8414-4df4-9366-43a9cd003f79")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 79.2624 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "IMU_NCS"
+		(shape input)
+		(at 156.21 52.07 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "12d34676-9da7-40fa-9848-9da860875f64")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.3595 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "TXD_CANFD"
+		(shape input)
+		(at 92.71 110.49 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "44eb521c-d21b-4f00-9f3e-3ff1f5dbdcef")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 79.2624 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MAG_DRDY"
+		(shape input)
+		(at 156.21 87.63 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "49f8de3a-245a-48af-b01c-e244855e8fbe")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 168.8714 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "IMU_RESETN"
+		(shape input)
+		(at 156.21 90.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "58934bca-66b9-4bbd-b253-687fbbc3c59a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 170.6251 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape input)
+		(at 26.67 113.03 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "79216b6e-6ba6-4af0-8fd9-fbf2d473e910")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 34.7352 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "D3_NAND"
+		(shape input)
+		(at 156.21 153.67 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "84becad5-a5a0-496a-96ca-54efba62b5ca")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.6619 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CMD_NAND"
+		(shape input)
+		(at 92.71 113.03 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "852580fd-12bf-4f86-a8d0-a1f104a889da")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 79.7462 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "CLK_SD"
+		(shape input)
+		(at 156.21 115.57 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "91727210-9fa9-470a-b899-e20a6ae0e2d5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 166.2104 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "I2C_SCL"
+		(shape input)
+		(at 156.21 100.33 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "92fa2f1a-a169-4b8a-a495-fbaacf087b05")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 166.7547 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "D2_NAND"
+		(shape input)
+		(at 156.21 151.13 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "93b62032-e80e-45c2-8df7-9500aa7f1abb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.6619 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "IMU_MISO"
+		(shape input)
+		(at 156.21 57.15 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "986f2956-1471-4ddf-a0a2-45b6f7d3f338")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 168.1457 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "DAT0_SD"
+		(shape input)
+		(at 156.21 118.11 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a864a5b2-d202-4edd-8f2e-bd86659dcbb2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.178 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CARD_DETECT"
+		(shape input)
+		(at 156.21 110.49 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aa714768-dd21-422c-9eb2-cadbbdc84cc1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.8346 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "D0_NAND"
+		(shape input)
+		(at 156.21 146.05 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "af806834-9987-47e0-9035-28b94e644611")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.6619 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "I2C_SDA"
+		(shape input)
+		(at 156.21 102.87 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "be6d5b5b-6d61-4b4c-9338-c09c0e23346a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 166.8152 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "IMU_MOSI"
+		(shape input)
+		(at 156.21 59.69 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c9db1712-1c36-4c27-94c5-99e19db5493a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 168.1457 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CMD_SD"
+		(shape input)
+		(at 156.21 120.65 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ce7c2eb5-3702-46a1-971f-dab7a3e7b9ca")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 166.6337 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "RXD_CANFD"
+		(shape input)
+		(at 92.71 107.95 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "db74173b-a9b4-4624-b05e-ff993c0824ca")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 78.96 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "DAT3_SD"
+		(shape input)
+		(at 156.21 113.03 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dba9fe3a-2946-4499-a916-104b0a5332a3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.178 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "IMU_SCLK"
+		(shape input)
+		(at 156.21 54.61 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e276a0a6-fa9a-41c7-8c4b-57a95ef051e1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 168.3271 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CLK_NAND"
+		(shape input)
+		(at 167.64 156.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e6139b9c-3bff-4d87-9668-da205252937e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.1805 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "IMU_ODR"
+		(shape input)
+		(at 156.21 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e9bfe626-af2e-4f3a-9970-a41b55500a92")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.42 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "D1_NAND"
+		(shape input)
+		(at 156.21 148.59 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ed1a9d12-8599-4a93-85a1-7016bbb4c5aa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.6619 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(symbol
 		(lib_id "TCLib:C")

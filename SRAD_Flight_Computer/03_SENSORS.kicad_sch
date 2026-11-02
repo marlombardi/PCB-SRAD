@@ -2905,36 +2905,6 @@
 		(uuid "fcf3bf0f-9945-41b9-8f1b-c4efd8f947ed")
 	)
 	(label "+3V3"
-		(at 76.2 113.03 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0677b909-8f53-4077-8298-5fe06a1e34c3")
-	)
-	(label "I2C_SDA"
-		(at 144.78 67.31 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "087398d2-bd40-4a86-ab1d-fc534891c690")
-	)
-	(label "IMU_ODR"
-		(at 76.2 54.61 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "09d61ab4-83c5-4b32-bb13-d840efab67fa")
-	)
-	(label "+3V3"
 		(at 185.42 114.3 0)
 		(effects
 			(font
@@ -2943,36 +2913,6 @@
 			(justify left bottom)
 		)
 		(uuid "3324b71a-9140-41c7-9ae0-c3fbbc2b8691")
-	)
-	(label "REGOUT"
-		(at 71.12 54.61 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3d5a8060-8587-4d09-abe0-89662f5529a7")
-	)
-	(label "IMU_MOSI"
-		(at 52.07 86.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5de78fa8-87ef-4a42-9198-327600d30938")
-	)
-	(label "IMU_NCS"
-		(at 68.58 113.03 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "62a6e0bf-a27a-46e7-8c3f-bbe3d63f552a")
 	)
 	(label "+3V3"
 		(at 69.85 33.02 0)
@@ -2983,36 +2923,6 @@
 			(justify left bottom)
 		)
 		(uuid "72a0d5af-793f-4af7-aaf8-bad7c70b0659")
-	)
-	(label "IMU_MISO"
-		(at 68.58 54.61 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8d198e33-25a3-479f-b66a-8e65a3476eb2")
-	)
-	(label "IMU_SCLK"
-		(at 66.04 113.03 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8e28a627-c69d-4e27-a442-ced773db3b04")
-	)
-	(label "MAG_DRDY"
-		(at 218.44 72.39 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "90c724f5-1447-4202-bc98-89a494e178ad")
 	)
 	(label "I2C_SDA"
 		(at 223.52 128.27 0)
@@ -3044,16 +2954,6 @@
 		)
 		(uuid "9a7362b6-8517-467d-8a71-f6f67e56e297")
 	)
-	(label "REGOUT"
-		(at 24.13 59.69 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b838e90f-8130-41ce-92b1-771d8aaadb19")
-	)
 	(label "+3V3"
 		(at 144.78 64.77 180)
 		(effects
@@ -3074,25 +2974,293 @@
 		)
 		(uuid "ce84112b-37ac-4c9f-8b96-1e755e829d38")
 	)
-	(label "I2C_SCL"
-		(at 144.78 59.69 180)
+	(global_label "IMU_NCS"
+		(shape input)
+		(at 68.58 113.03 270)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify right)
 		)
-		(uuid "d6d31daa-ad76-4ea0-ab5c-81d3a807f9a3")
+		(uuid "08dc49c9-064e-45cc-a844-f4b012230484")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 68.58 124.1795 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
-	(label "IMU_RESETN"
-		(at 93.98 86.36 0)
+	(global_label "MAG_DRDY"
+		(shape input)
+		(at 218.44 72.39 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "e93a42eb-705a-4af4-9503-fc7cfb910e6b")
+		(uuid "220c36d1-8a97-4bc8-ba4b-3eec1b9db9f5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.1014 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "IMU_MOSI"
+		(shape input)
+		(at 52.07 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4dc287c1-ec6b-4b13-8bc3-81d29cb91937")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 40.1343 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "I2C_SDA"
+		(shape input)
+		(at 144.78 67.31 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "51c36b32-8dfd-4009-bc6b-26ca0f15a019")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 134.1748 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "IMU_SCLK"
+		(shape input)
+		(at 66.04 113.03 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5f78faa0-08e0-41ab-8b1c-f8d33719a250")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 66.04 125.1471 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "IMU_RESETN"
+		(shape input)
+		(at 93.98 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "64dafe7c-6b8d-4632-881f-0db9ec8b9ef1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 108.3951 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "I2C_SCL"
+		(shape input)
+		(at 144.78 59.69 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6d1cefeb-9f19-4bca-aeb4-82291582e8c0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 134.2353 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape input)
+		(at 76.2 113.03 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b4246fa2-4efc-4c5f-a6f0-77a993e90813")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.2 121.0952 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "IMU_ODR"
+		(shape input)
+		(at 76.2 54.61 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cc62354c-8433-4d8d-9752-c26d62578eeb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.2 43.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "REGOUT"
+		(shape input)
+		(at 71.12 54.61 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "eb9724f6-9948-4955-bb01-dd870b1d2e74")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 71.12 44.3072 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "IMU_MISO"
+		(shape input)
+		(at 68.58 54.61 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f4d83a7d-cf23-4a23-8efe-475537d9e3e0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 68.58 42.6743 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "REGOUT"
+		(shape input)
+		(at 24.13 59.69 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f5892d70-23fd-4921-9bfc-45aeff65b900")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 34.4328 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
