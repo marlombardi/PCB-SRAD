@@ -4290,6 +4290,16 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 110.49) (xy 93.98 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d0aa5ac-5d23-4227-8b4d-11cd528e6d87")
+	)
+	(wire
+		(pts
 			(xy 217.17 22.86) (xy 228.6 22.86)
 		)
 		(stroke
@@ -4387,6 +4397,16 @@
 			(type default)
 		)
 		(uuid "7ece6e63-d4a4-492c-826b-a4a4cb290717")
+	)
+	(wire
+		(pts
+			(xy 92.71 107.95) (xy 93.98 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8564bd11-687c-4b5f-b800-50e46df22d75")
 	)
 	(wire
 		(pts
@@ -4860,6 +4880,16 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 115.57) (xy 93.98 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed0646a4-b683-4d21-b3d9-1c075211d0b0")
+	)
+	(wire
+		(pts
 			(xy 250.19 21.59) (xy 256.54 21.59)
 		)
 		(stroke
@@ -5138,6 +5168,16 @@
 		)
 		(uuid "7e30a1be-10aa-4702-97bb-c4b9000a12eb")
 	)
+	(label "RXD_CANFD"
+		(at 92.71 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8a531c1c-4125-4942-870d-75cfc5698295")
+	)
 	(label "SWCLK"
 		(at 40.64 34.29 0)
 		(effects
@@ -5208,6 +5248,16 @@
 		)
 		(uuid "995c73f7-84b9-465c-92f3-08396f4dfe57")
 	)
+	(label "TXD_CANFD"
+		(at 92.71 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9dca1b77-134b-48cd-87a2-c5b90260b0a6")
+	)
 	(label "DAT3_SD"
 		(at 156.21 113.03 0)
 		(effects
@@ -5247,6 +5297,16 @@
 			(justify left bottom)
 		)
 		(uuid "c1600e88-3546-49b9-89b9-35359d1e2dbf")
+	)
+	(label "STB_CANFD"
+		(at 92.71 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c8bb46e1-5815-447d-8c09-4e1afd37d05c")
 	)
 	(label "OE_CLK"
 		(at 34.29 125.73 180)
