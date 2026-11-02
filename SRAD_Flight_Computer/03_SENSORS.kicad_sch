@@ -3173,6 +3173,170 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 181.61 125.73 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1cf1093d-4bd3-42c4-85cd-645cd6e18b4d")
+		(property "Reference" "C34"
+			(at 177.8 124.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 177.8 126.9999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 180.6448 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 181.61 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a2512331-63cc-44b1-9eef-b39fe5a1a917")
+		)
+		(pin "1"
+			(uuid "053c6f75-14bf-4433-af31-e17a38b64961")
+		)
+		(instances
+			(project "SRAD_Flight_Computer"
+				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/c653841c-f054-41b2-8b34-452f29201453"
+					(reference "C34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 87.63 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1facb14c-fc73-43f8-ad39-356046368e3a")
+		(property "Reference" "C27"
+			(at 91.44 44.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 91.44 46.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 88.5952 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 87.63 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "17c69cc7-9f77-4fee-b24f-42fad9073170")
+		)
+		(pin "1"
+			(uuid "7e40a290-07a6-494b-b964-5e9ae2a57cf0")
+		)
+		(instances
+			(project "SRAD_Flight_Computer"
+				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/c653841c-f054-41b2-8b34-452f29201453"
+					(reference "C27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "2026-10-11_19-58-15:LIS2MDLTR")
 		(at 146.05 59.69 0)
 		(unit 1)
@@ -3285,8 +3449,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 87.63 45.72 0)
+		(lib_id "Device:R")
+		(at 91.44 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3295,9 +3459,91 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3d62288f-ec84-4dd9-812f-82cbef98df2f")
-		(property "Reference" "C27"
-			(at 91.44 44.4499 0)
+		(uuid "4368268e-b2f1-47ff-837b-c5b3c2644cb7")
+		(property "Reference" "R16"
+			(at 93.98 91.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 93.98 93.9799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 89.662 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 91.44 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5bb343b4-2543-44b6-9276-dcbadb94488d")
+		)
+		(pin "1"
+			(uuid "8e576dc2-da50-478c-98e4-e30b0beec9fb")
+		)
+		(instances
+			(project "SRAD_Flight_Computer"
+				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/c653841c-f054-41b2-8b34-452f29201453"
+					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 237.49 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4e44e008-c5fc-490b-b9e6-df644fb442c2")
+		(property "Reference" "C31"
+			(at 241.3 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3308,7 +3554,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 91.44 46.9899 0)
+			(at 241.3 63.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3318,8 +3564,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 88.5952 49.53 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 238.4552 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3330,7 +3576,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 45.72 0)
+			(at 237.49 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3341,7 +3587,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 87.63 45.72 0)
+			(at 237.49 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3352,178 +3598,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "5173efef-aa89-4bee-a106-dfd09c79195f")
+			(uuid "9bac20f1-4f6b-44df-b368-2ca7d29733c5")
 		)
 		(pin "1"
-			(uuid "893ec3fa-e7ee-4738-8a5b-34379b7fbf83")
+			(uuid "8d33875d-105d-42f0-9d68-b86c1b03b128")
 		)
 		(instances
 			(project "SRAD_Flight_Computer"
 				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/c653841c-f054-41b2-8b34-452f29201453"
-					(reference "C27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 251.46 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3d8ecd12-fd0c-43f8-910f-63f1c239d1d2")
-		(property "Reference" "C32"
-			(at 255.27 60.9599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10u"
-			(at 255.27 63.4999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 252.4252 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 251.46 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 251.46 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b533c0d8-dd4c-4491-9572-e95fd467c0fc")
-		)
-		(pin "1"
-			(uuid "95e26115-4eb0-4b4a-887d-a9073653bd66")
-		)
-		(instances
-			(project "SRAD_Flight_Computer"
-				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/c653841c-f054-41b2-8b34-452f29201453"
-					(reference "C32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 52.07 45.72 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4745e58a-4c1c-4ed6-b4df-48a6eab229e6")
-		(property "Reference" "C28"
-			(at 48.26 44.4499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10n"
-			(at 48.26 46.9899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 51.1048 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 52.07 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 52.07 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "064d9916-2a3f-4523-9517-a723f7f9c9d9")
-		)
-		(pin "1"
-			(uuid "5d17da92-0bae-4928-9402-f4cea93aaa17")
-		)
-		(instances
-			(project "SRAD_Flight_Computer"
-				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/c653841c-f054-41b2-8b34-452f29201453"
-					(reference "C28")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -3765,87 +3848,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 265.43 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "64df813f-1c98-4990-8af4-3d8329fdbad6")
-		(property "Reference" "C33"
-			(at 269.24 60.9599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 269.24 63.4999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 266.3952 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 265.43 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 265.43 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "08d79d77-7865-4016-926d-577167d311ed")
-		)
-		(pin "1"
-			(uuid "6580a25b-33aa-432a-b6b7-a0e43ee48c2e")
-		)
-		(instances
-			(project "SRAD_Flight_Computer"
-				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/c653841c-f054-41b2-8b34-452f29201453"
-					(reference "C33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 52.07 53.34 0)
 		(unit 1)
@@ -3918,6 +3920,88 @@
 			(project "SRAD_Flight_Computer"
 				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/c653841c-f054-41b2-8b34-452f29201453"
 					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 52.07 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "77843685-5a18-41be-90bb-6e78acc2367e")
+		(property "Reference" "C28"
+			(at 55.88 44.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10n"
+			(at 55.88 46.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 53.0352 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 52.07 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "dded6539-83dc-46c1-80d1-963a56d229cd")
+		)
+		(pin "1"
+			(uuid "14813a8d-16ad-4683-9cf7-fd349706b106")
+		)
+		(instances
+			(project "SRAD_Flight_Computer"
+				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/c653841c-f054-41b2-8b34-452f29201453"
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -4186,6 +4270,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 138.43 74.93 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "98a61208-5a8b-4e91-b12e-452e26111648")
+		(property "Reference" "C30"
+			(at 134.62 73.6599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220n"
+			(at 134.62 76.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 137.4648 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 138.43 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a6707d68-5bbd-4fc8-843c-1fb05df86a98")
+		)
+		(pin "1"
+			(uuid "794e8d56-21b2-48b2-9f05-d40c1ca12b40")
+		)
+		(instances
+			(project "SRAD_Flight_Computer"
+				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/c653841c-f054-41b2-8b34-452f29201453"
+					(reference "C30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 181.61 133.35 0)
 		(unit 1)
@@ -4420,9 +4586,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 91.44 92.71 0)
-		(mirror x)
+		(lib_id "Device:C")
+		(at 24.13 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4431,172 +4596,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "bd767308-96d3-4e64-a34a-a0a4aafe6b06")
-		(property "Reference" "R16"
-			(at 93.98 93.9801 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 93.98 91.4401 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
-			(at 89.662 92.71 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 91.44 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "94f392ff-a996-403e-a4e4-6ae77eabf618")
-		)
-		(pin "2"
-			(uuid "9f9020cc-3aa9-4f00-aedb-1d876b9d98a8")
-		)
-		(instances
-			(project "SRAD_Flight_Computer"
-				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/c653841c-f054-41b2-8b34-452f29201453"
-					(reference "R16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 181.61 125.73 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c7c19cd2-c5d9-4dd9-87fb-f0f9ef57b7ed")
-		(property "Reference" "C34"
-			(at 177.8 124.4599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100N"
-			(at 177.8 126.9999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 180.6448 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 181.61 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 181.61 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "37832a5e-587e-42c7-b3e4-189d88a182ad")
-		)
-		(pin "1"
-			(uuid "225c25c3-2a38-4205-974e-89e717b2d234")
-		)
-		(instances
-			(project "SRAD_Flight_Computer"
-				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/c653841c-f054-41b2-8b34-452f29201453"
-					(reference "C34")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 237.49 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d3a3e824-af6c-4206-be7c-cc863a1e350c")
-		(property "Reference" "C31"
-			(at 241.3 60.9599 0)
+		(uuid "b67a0a9c-41cd-4323-a5f0-bf27b0712aa6")
+		(property "Reference" "C29"
+			(at 27.94 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4607,7 +4609,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 241.3 63.4999 0)
+			(at 27.94 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4617,8 +4619,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 238.4552 66.04 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 25.0952 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4629,7 +4631,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 62.23 0)
+			(at 24.13 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4640,7 +4642,89 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 237.49 62.23 0)
+			(at 24.13 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9f90245d-5734-4515-a019-950d1740b042")
+		)
+		(pin "2"
+			(uuid "1d5b1e7e-4674-472a-804e-c73d5f9a7735")
+		)
+		(instances
+			(project "SRAD_Flight_Computer"
+				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/c653841c-f054-41b2-8b34-452f29201453"
+					(reference "C29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 265.43 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bfac3336-16c1-4b66-9c57-9cbc872fb8cb")
+		(property "Reference" "C33"
+			(at 269.24 60.9599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 269.24 63.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 266.3952 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 265.43 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4651,15 +4735,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "17711866-d187-4787-974b-54be31259afc")
+			(uuid "f8d529fb-3f62-44df-8396-839511deb721")
 		)
 		(pin "1"
-			(uuid "edc3a3dd-c6dd-41a3-addd-6be1f80c29a9")
+			(uuid "da64349a-4f44-4081-b0d3-6b39e3edca07")
 		)
 		(instances
 			(project "SRAD_Flight_Computer"
 				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/c653841c-f054-41b2-8b34-452f29201453"
-					(reference "C31")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -4823,7 +4907,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 24.13 67.31 0)
+		(at 251.46 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4832,9 +4916,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d955807b-b0a0-4233-875a-31669c56b50a")
-		(property "Reference" "C29"
-			(at 27.94 66.0399 0)
+		(uuid "f977daaf-5821-401f-a35b-41c3a5f920d4")
+		(property "Reference" "C32"
+			(at 255.27 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4844,8 +4928,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
-			(at 27.94 68.5799 0)
+		(property "Value" "10u"
+			(at 255.27 63.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4855,8 +4939,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 25.0952 71.12 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 252.4252 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4867,7 +4951,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 24.13 67.31 0)
+			(at 251.46 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4878,7 +4962,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 24.13 67.31 0)
+			(at 251.46 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4889,97 +4973,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "d7e6c0e5-e2bc-451f-ad41-2f1a560a23fd")
+			(uuid "06131fbd-23e5-450c-a649-e7188d330a99")
 		)
 		(pin "1"
-			(uuid "287dd9da-5982-4ff7-b9f3-a20082305114")
+			(uuid "e5123cf2-2166-49f5-a7c9-fedb410874f2")
 		)
 		(instances
 			(project "SRAD_Flight_Computer"
 				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/c653841c-f054-41b2-8b34-452f29201453"
-					(reference "C29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 138.43 74.93 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "da7ca697-5167-4ead-a976-25ca2e86eae8")
-		(property "Reference" "C30"
-			(at 134.62 73.6599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "220n"
-			(at 134.62 76.1999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 137.4648 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 138.43 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 138.43 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "83c6429f-0b92-4f65-a67b-59296a328e82")
-		)
-		(pin "1"
-			(uuid "d9afa485-1ac6-4173-91df-bfe223be5a81")
-		)
-		(instances
-			(project "SRAD_Flight_Computer"
-				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/c653841c-f054-41b2-8b34-452f29201453"
-					(reference "C30")
+					(reference "C32")
 					(unit 1)
 				)
 			)
