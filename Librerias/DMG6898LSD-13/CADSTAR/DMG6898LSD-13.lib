@@ -1,0 +1,18 @@
+.DMG6898LSD-13 :1 ;Diodes Inc DMG6898LSD-13 Dual N-channel MOSFET Transistor, 9.5 A, 20 V, 8-Pin SOIC
+SOIC127P600X170-8N
+*STM Q
+*NGS
+*PLB 1="S2" 2="G2" 3="S1" 4="G1" 5="D1_1" 6="D1_2" 7="D2_1" 8="D2_2"
+*MXP 8
+*DFN DMG6898LSD-13
+~!Manufacturer_Name (Diodes Incorporated)
+~!Manufacturer_Part_Number (DMG6898LSD-13)
+~!Mouser Part Number (621-DMG6898LSD-13)
+~!Link Mouser Price/Stock (https://www.mouser.com/Search/Refine.aspx?Keyword=621-DMG6898LSD-13)
+~!Arrow Part Number (DMG6898LSD-13)
+~!Link Arrow Price/Stock (https://www.arrow.com/en/products/dmg6898lsd-13/diodes-incorporated?utm_currency=USD&region=nac)
+~!Link Datasheet (https://www.diodes.com//assets/Datasheets/DMG6898LSD.pdf)
+~!Height (1.7mm)
+~!3D_Model (DMG6898LSD-13)
+DMG6898LSD-13
+1.1!U 2.1!U 3.1!U 4.1!U 8.1!U 7.1!U 6.1!U 5.1!U 

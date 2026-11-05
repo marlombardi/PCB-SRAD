@@ -6635,9 +6635,9 @@
 			)
 		)
 	)
-	(global_label "STB_CANFD"
+	(global_label "MAIN_FIRE"
 		(shape input)
-		(at 92.71 115.57 180)
+		(at 92.71 110.49 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6645,9 +6645,9 @@
 			)
 			(justify right)
 		)
-		(uuid "08c3c1a2-8414-4df4-9366-43a9cd003f79")
+		(uuid "0d8f7a49-5448-44ec-8567-1d80a9ae5a54")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 79.2624 115.57 0)
+			(at 80.1695 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6707,9 +6707,9 @@
 			)
 		)
 	)
-	(global_label "TXD_CANFD"
+	(global_label "DROGUE_FIRE"
 		(shape input)
-		(at 92.71 110.49 180)
+		(at 92.71 107.95 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6717,9 +6717,9 @@
 			)
 			(justify right)
 		)
-		(uuid "44eb521c-d21b-4f00-9f3e-3ff1f5dbdcef")
+		(uuid "48e78941-ae72-42ba-875b-f170a6b1733a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 79.2624 110.49 0)
+			(at 77.0248 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7200,30 +7200,6 @@
 		(uuid "ce7c2eb5-3702-46a1-971f-dab7a3e7b9ca")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 81.0163 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "RXD_CANFD"
-		(shape input)
-		(at 92.71 107.95 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "db74173b-a9b4-4624-b05e-ff993c0824ca")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.96 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

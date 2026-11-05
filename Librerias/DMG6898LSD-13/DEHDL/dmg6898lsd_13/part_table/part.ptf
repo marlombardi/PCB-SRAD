@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'DMG6898LSD_13'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Diodes Incorporated", "DMG6898LSD-13" (!) = "", "SOIC127P600X170-8N", "Small Outline Packages", "621-DMG6898LSD-13", "https://www.mouser.com/Search/Refine.aspx?Keyword=621-DMG6898LSD-13", "DMG6898LSD-13", "https://www.arrow.com/en/products/dmg6898lsd-13/diodes-incorporated?utm_currency=USD&region=nac", "Diodes Inc DMG6898LSD-13 Dual N-channel MOSFET Transistor, 9.5 A, 20 V, 8-Pin SOIC", "https://www.diodes.com//assets/Datasheets/DMG6898LSD.pdf", "1.7 mm"
+END_PART
+
+END.
