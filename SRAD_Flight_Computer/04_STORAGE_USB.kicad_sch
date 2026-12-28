@@ -6154,7 +6154,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:LGA-8_L6.0-W8.0-P1.27-TL"
+		(property "Footprint" "Package_LGA:LGA-8_8x6mm_P1.27mm"
 			(at 194.31 63.5 0)
 			(hide yes)
 			(show_name no)

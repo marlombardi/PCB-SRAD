@@ -6,52 +6,6 @@
 	(paper "A4")
 	(lib_symbols)
 	(sheet
-		(at 179.07 22.86)
-		(size 31.75 20.32)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "5af311bf-a196-46a6-956e-9d17f1337d5a")
-		(property "Sheetname" "CAN_IO"
-			(at 179.07 22.1484 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "05_CAN_IO.kicad_sch"
-			(at 179.07 43.7646 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "SRAD_Flight_Computer"
-				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9"
-					(page "6")
-				)
-			)
-		)
-	)
-	(sheet
 		(at 33.02 22.86)
 		(size 30.48 20.32)
 		(exclude_from_sim no)

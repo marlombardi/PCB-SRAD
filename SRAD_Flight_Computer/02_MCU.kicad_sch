@@ -9367,7 +9367,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "STM32H563VITx"
+		(property "Value" "STM32H563VGT6"
 			(at 129.1433 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9378,7 +9378,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_QFP:LQFP-100_14x14mm_P0.5mm"
+		(property "Footprint" "pip:LQFP-100_L14.0-W14.0-P0.50-LS16.0-BL"
 			(at 99.06 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -11648,7 +11648,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "pip:BUZ-TH_BD14.1-P7.62-D1.0-FD"
 			(at 243.205 72.39 90)
 			(hide yes)
 			(show_name no)

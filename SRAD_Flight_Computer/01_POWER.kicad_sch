@@ -7259,7 +7259,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4816f3ac-d4c7-422c-87f5-cd751b2939fe")
-		(property "Reference" "MAIN"
+		(property "Reference" "MAIN1"
 			(at 256.54 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7281,7 +7281,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_SPT:PhoenixContact_SPT_1.5_2-H-3.5_1x02_P3.5mm_Horizontal"
+		(property "Footprint" "Connector_Wago:Wago_734-162_1x02_P3.50mm_Horizontal"
 			(at 255.27 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -7323,7 +7323,7 @@
 		(instances
 			(project "SRAD_Flight_Computer"
 				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/b33d6837-98d1-4c0c-b7da-231021990d87"
-					(reference "MAIN")
+					(reference "MAIN1")
 					(unit 1)
 				)
 			)
@@ -7682,7 +7682,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4fdd8407-1d99-4cd2-8340-4158a7851d99")
-		(property "Reference" "Vin"
+		(property "Reference" "Vin1"
 			(at 36.195 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7702,7 +7702,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOT95P280X145-6N"
+		(property "Footprint" "Connector_Wago:Wago_734-162_1x02_P3.50mm_Horizontal"
 			(at 35.56 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -7744,7 +7744,7 @@
 		(instances
 			(project "SRAD_Flight_Computer"
 				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/b33d6837-98d1-4c0c-b7da-231021990d87"
-					(reference "Vin")
+					(reference "Vin1")
 					(unit 1)
 				)
 			)
@@ -9984,7 +9984,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a9ed305b-f85d-497a-aa18-70ac60a7be7b")
-		(property "Reference" "PYRO_ARM"
+		(property "Reference" "PYRO_ARM1"
 			(at 200.025 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10004,7 +10004,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_SPT:PhoenixContact_SPT_1.5_2-H-3.5_1x02_P3.5mm_Horizontal"
+		(property "Footprint" "Connector_Wago:Wago_734-162_1x02_P3.50mm_Horizontal"
 			(at 199.39 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -10046,7 +10046,7 @@
 		(instances
 			(project "SRAD_Flight_Computer"
 				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/b33d6837-98d1-4c0c-b7da-231021990d87"
-					(reference "PYRO_ARM")
+					(reference "PYRO_ARM1")
 					(unit 1)
 				)
 			)
@@ -10310,7 +10310,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b201c203-9b21-40ac-8c6e-3374c86177a8")
-		(property "Reference" "DROGUE"
+		(property "Reference" "DROGUE1"
 			(at 259.08 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10332,7 +10332,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_SPT:PhoenixContact_SPT_1.5_2-H-3.5_1x02_P3.5mm_Horizontal"
+		(property "Footprint" "Connector_Wago:Wago_734-162_1x02_P3.50mm_Horizontal"
 			(at 257.81 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -10374,7 +10374,7 @@
 		(instances
 			(project "SRAD_Flight_Computer"
 				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/b33d6837-98d1-4c0c-b7da-231021990d87"
-					(reference "DROGUE")
+					(reference "DROGUE1")
 					(unit 1)
 				)
 			)
@@ -10392,7 +10392,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b58ec85e-60f8-47e2-9d2e-c030ec357874")
-		(property "Reference" "SW_ON"
+		(property "Reference" "SW_ON1"
 			(at 58.42 62.8649 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10414,7 +10414,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_SPT:PhoenixContact_SPT_1.5_2-H-3.5_1x02_P3.5mm_Horizontal"
+		(property "Footprint" "Connector_Wago:Wago_734-162_1x02_P3.50mm_Horizontal"
 			(at 54.61 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10456,7 +10456,7 @@
 		(instances
 			(project "SRAD_Flight_Computer"
 				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/b33d6837-98d1-4c0c-b7da-231021990d87"
-					(reference "SW_ON")
+					(reference "SW_ON1")
 					(unit 1)
 				)
 			)
@@ -11691,7 +11691,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Coilcraft_XxL4020"
+		(property "Footprint" "pip:IND-SMD_L4.0-W4.0-A"
 			(at 171.45 130.81 0)
 			(hide yes)
 			(show_name no)

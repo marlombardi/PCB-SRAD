@@ -661,7 +661,7 @@
         "uuid": "182f0517-0485-456d-8a9e-c90e070dbbb9"
       }
     ],
-    "used_designators": "U1-6,IC1-5,J1-5,R1-47,DROGUE1,#PWR1-73,L1,C1-46,FB1,TP1-20,Y1,Q1-2,BZ1,SW1-2,SW_EXT1-2,D1-3,SW_ON1,PYRO_ARM1-2",
+    "used_designators": "U1-6,IC1-5,J1-5,R1-47,DROGUE1,#PWR1-73,L1,C1-46,FB1,TP1-20,Y1,Q1-2,BZ1,SW1-2,SW_EXT1-2,D1-3,SW_ON1,PYRO_ARM1-2,MAIN1,Vin1",
     "variants": []
   },
   "sheets": [
@@ -684,10 +684,6 @@
     [
       "eba6c82f-0698-4057-b549-01a0986470e1",
       "STORAGE_USB"
-    ],
-    [
-      "5af311bf-a196-46a6-956e-9d17f1337d5a",
-      "CAN_IO"
     ]
   ],
   "text_variables": {},
