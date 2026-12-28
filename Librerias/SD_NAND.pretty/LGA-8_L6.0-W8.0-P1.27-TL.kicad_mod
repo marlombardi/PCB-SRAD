@@ -37,7 +37,7 @@
 	(fp_line (start 4.00 -3.00) (end 4.00 3.00) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 4.00 3.00) (end -4.00 3.00) (layer F.CrtYd) (width 0.05))
 	(fp_line (start -4.00 3.00) (end -4.00 -3.00) (layer F.CrtYd) (width 0.05))
-	(model "C:/Users/B/Documents/ROCKETRY/PCB-SRAD/PCB-SRAD/Librerias/easyeda2kicad.3dshapes/LGA-8_L6.0-W8.0-H0.8-P1.27.wrl"
+	(model "${KIPRJMOD}/../Librerias/3D/LGA-8_L6.0-W8.0-H0.8-P1.27.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

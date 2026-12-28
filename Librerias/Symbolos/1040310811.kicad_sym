@@ -6,7 +6,7 @@
     (property "Value" "1040310811" (at 39.37 5.08 0)
       (effects (font (size 1.27 1.27)) (justify left top))
     )
-    (property "Footprint" "1040310811" (at 39.37 -94.92 0)
+    (property "Footprint" "Footprints:1040310811" (at 39.37 -94.92 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
     (property "Datasheet" "https://www.molex.com/en-us/products/part-detail-pdf/1040310811?display=pdf" (at 39.37 -194.92 0)

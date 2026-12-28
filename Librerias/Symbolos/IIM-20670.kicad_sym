@@ -6,7 +6,7 @@
     (property "Value" "IIM-20670" (at 31.75 22.86 0)
       (effects (font (size 1.27 1.27)) (justify left top))
     )
-    (property "Footprint" "QFN50P450X450X115-25N" (at 31.75 -77.14 0)
+    (property "Footprint" "Footprints:QFN50P450X450X115-25N" (at 31.75 -77.14 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
     (property "Datasheet" "https://invensense.tdk.com/download-pdf/iim-20670-product-brief/" (at 31.75 -177.14 0)

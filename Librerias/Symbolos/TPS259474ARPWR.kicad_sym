@@ -6,7 +6,7 @@
     (property "Value" "TPS259474ARPWR" (at 41.91 5.08 0)
       (effects (font (size 1.27 1.27)) (justify left top))
     )
-    (property "Footprint" "TPS259474ARPWR" (at 41.91 -94.92 0)
+    (property "Footprint" "Footprints:TPS259474ARPWR" (at 41.91 -94.92 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
     (property "Datasheet" "https://www.ti.com/lit/gpn/tps25947?HQS=ti-null-null-sf-df-pf-sep-wwe&DCM=yes" (at 41.91 -194.92 0)

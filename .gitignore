@@ -1,0 +1,9 @@
+# Historial local y archivos temporales de KiCad
+.history/
+*.lck
+_autosave-*
+*-backups/
+fp-info-cache
+
+# Archivos de fabricacion (se generan desde el PCB)
+gerbers/

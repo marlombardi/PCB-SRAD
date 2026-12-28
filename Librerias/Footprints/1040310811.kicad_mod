@@ -40,7 +40,7 @@
   (pad G4 smd rect (at 2.240 -5.525 90) (size 1.350 1.900) (layers F.Cu F.Paste F.Mask))
   (pad CD1 smd rect (at 5.740 -4.55 90) (size 1.000 1.200) (layers F.Cu F.Paste F.Mask))
   (pad CD2 smd rect (at 5.740 -0.85 90) (size 1.000 1.200) (layers F.Cu F.Paste F.Mask))
-  (model 1040310811.stp
+  (model "${KIPRJMOD}/../Librerias/3D/1040310811.stp"
     (at (xyz -1.750787449634 0.067322836147519 0.02401574859469))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 0))

@@ -1,4 +1,4 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "Simbolos") (type "KiCad") (uri "C:/Users/maria/Desktop/Rocketry/PCB-SRAD/Librerias/Symbolos") (options "") (descr ""))
+	(lib (name "Simbolos") (type "KiCad") (uri "${KIPRJMOD}/../Librerias/Symbolos") (options "") (descr ""))
 )

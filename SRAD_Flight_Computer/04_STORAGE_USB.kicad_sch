@@ -1181,7 +1181,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SD_NAND:CSNP4GCR01-BOW"
+		(symbol "Simbolos:CSNP4GCR01-BOW"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1207,7 +1207,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:LGA-8_L6.0-W8.0-P1.27-TL"
+			(property "Footprint" "Package_LGA:LGA-8_8x6mm_P1.27mm"
 				(at 0 -11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1482,7 +1482,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "1040310811"
+			(property "Footprint" "Footprints:1040310811"
 				(at 39.37 -94.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2444,6 +2444,14 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f72a64cd-0c4c-4683-b35f-a2df34869f2e")
+	)
+	(no_connect
+		(at 59.69 158.75)
+		(uuid "78da62d4-f82c-4628-9a9d-e6a60b1b6607")
+	)
+	(no_connect
+		(at 59.69 156.21)
+		(uuid "afcb8083-78a1-4d3e-9b67-3088d302be3e")
 	)
 	(wire
 		(pts
@@ -6123,7 +6131,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SD_NAND:CSNP4GCR01-BOW")
+		(lib_id "Simbolos:CSNP4GCR01-BOW")
 		(at 194.31 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -6144,7 +6152,7 @@
 				)
 			)
 		)
-		(property "Value" "CSNP4GCR01-BOW"
+		(property "Value" "MKDV4GIL-AST"
 			(at 194.31 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6187,7 +6195,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CS(创世)"
+		(property "Manufacturer" "MK"
 			(at 194.31 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -6198,7 +6206,7 @@
 				)
 			)
 		)
-		(property "MPN" "CSNP4GCR01-BOW"
+		(property "MPN" "MKDV4GIL-AST"
 			(at 194.31 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6209,7 +6217,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2691595"
+		(property "LCSC Part" "C26159626"
 			(at 194.31 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -6690,7 +6698,7 @@
 				)
 			)
 		)
-		(property "Footprint" "1040310811"
+		(property "Footprint" "Footprints:1040310811"
 			(at 91.44 138.1 0)
 			(hide yes)
 			(show_name no)

@@ -6,7 +6,7 @@
     (property "Value" "MS560702BA03-50" (at 29.21 5.08 0)
       (effects (font (size 1.27 1.27)) (justify left top))
     )
-    (property "Footprint" "MS5607-02BA03" (at 29.21 -94.92 0)
+    (property "Footprint" "Footprints:MS5607-02BA03" (at 29.21 -94.92 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
     (property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS5607-02BA03&DocType=Data%20Sheet&DocLang=English&PartCntxt=MS560702BA03-50&DocFormat=pdf" (at 29.21 -194.92 0)

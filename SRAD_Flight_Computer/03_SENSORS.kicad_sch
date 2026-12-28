@@ -5,7 +5,7 @@
 	(uuid "f21a9e28-d632-495c-80a0-61b0025f5234")
 	(paper "A4")
 	(lib_symbols
-		(symbol "2026-10-11_19-58-15:LIS2MDLTR"
+		(symbol "Simbolos:LIS2MDLTR"
 			(pin_names
 				(offset 0.254)
 			)
@@ -34,7 +34,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LGA-12_2X2X1_STM"
+			(property "Footprint" "Footprints:LGA-12_2X2X1_STM"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -787,7 +787,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "IIM-20670:IIM-20670"
+		(symbol "Simbolos:IIM-20670"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -815,7 +815,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "QFN50P450X450X115-25N"
+			(property "Footprint" "Footprints:QFN50P450X450X115-25N"
 				(at 31.75 -77.14 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1399,7 +1399,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MS560702BA03-50:MS560702BA03-50"
+		(symbol "Simbolos:MS560702BA03-50"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1427,7 +1427,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "MS5607-02BA03"
+			(property "Footprint" "Footprints:MS5607-02BA03"
 				(at 29.21 -94.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2054,6 +2054,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f16bf9e5-6373-4349-ba88-ae94ab755a72")
+	)
+	(no_connect
+		(at 53.34 73.66)
+		(uuid "08f723ec-df69-4f73-b7e1-dacf809fd4da")
+	)
+	(no_connect
+		(at 88.9 73.66)
+		(uuid "38b65cbb-1165-4e48-8684-776203537f8d")
+	)
+	(no_connect
+		(at 222.25 130.81)
+		(uuid "b207a57a-6c52-4540-9bf6-de2f1ffab57f")
 	)
 	(wire
 		(pts
@@ -4092,7 +4104,7 @@
 		)
 	)
 	(symbol
-		(lib_id "2026-10-11_19-58-15:LIS2MDLTR")
+		(lib_id "Simbolos:LIS2MDLTR")
 		(at 146.05 59.69 0)
 		(unit 1)
 		(body_style 1)
@@ -4123,7 +4135,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LGA-12_2X2X1_STM"
+		(property "Footprint" "Footprints:LGA-12_2X2X1_STM"
 			(at 146.05 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -4447,7 +4459,7 @@
 		)
 	)
 	(symbol
-		(lib_id "IIM-20670:IIM-20670")
+		(lib_id "Simbolos:IIM-20670")
 		(at 53.34 86.36 0)
 		(mirror x)
 		(unit 1)
@@ -4478,7 +4490,7 @@
 				)
 			)
 		)
-		(property "Footprint" "QFN50P450X450X115-25N"
+		(property "Footprint" "Footprints:QFN50P450X450X115-25N"
 			(at 85.09 9.22 0)
 			(hide yes)
 			(show_name no)
@@ -5078,7 +5090,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MS560702BA03-50:MS560702BA03-50")
+		(lib_id "Simbolos:MS560702BA03-50")
 		(at 189.23 125.73 0)
 		(unit 1)
 		(body_style 1)
@@ -5109,7 +5121,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MS5607-02BA03"
+		(property "Footprint" "Footprints:MS5607-02BA03"
 			(at 218.44 220.65 0)
 			(hide yes)
 			(show_name no)

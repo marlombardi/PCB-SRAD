@@ -6,7 +6,7 @@
     (property "Value" "LIS2MDLTR" (id 1) (at 35.56 7.62 0)
       (effects (font (size 1.524 1.524)))
     )
-    (property "Footprint" "LGA-12_2X2X1_STM" (id 2) (at 0 0 0)
+    (property "Footprint" "Footprints:LGA-12_2X2X1_STM" (id 2) (at 0 0 0)
       (effects (font (size 1.27 1.27) italic) hide)
     )
     (property "Datasheet" "https://www.st.com/resource/en/datasheet/lis2mdl.pdf" (id 3) (at 0 0 0)

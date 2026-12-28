@@ -21,7 +21,7 @@
     )
     (property
       "Footprint"
-      "easyeda2kicad:LGA-8_L6.0-W8.0-P1.27-TL"
+      "Package_LGA:LGA-8_8x6mm_P1.27mm"
       (id 2)
       (at 0 -11.43 0)
       (effects (font (size 1.27 1.27) ) hide)

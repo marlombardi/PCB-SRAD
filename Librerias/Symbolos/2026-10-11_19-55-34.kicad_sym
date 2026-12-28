@@ -6,7 +6,7 @@
     (property "Value" "IIS3DWB10ISTR" (id 1) (at 27.94 7.62 0)
       (effects (font (size 1.524 1.524)))
     )
-    (property "Footprint" "LGA-16_4-5x4-5x1-5mm_STM" (id 2) (at 0 0 0)
+    (property "Footprint" "Footprints:LGA-16_4-5x4-5x1-5mm_STM" (id 2) (at 0 0 0)
       (effects (font (size 1.27 1.27) italic) hide)
     )
     (property "Datasheet" "https://www.st.com/resource/en/datasheet/iis3dwb10is.pdf" (id 3) (at 0 0 0)
