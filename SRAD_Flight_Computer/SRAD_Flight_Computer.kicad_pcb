@@ -9,6 +9,8 @@
 	(paper "A4")
 	(layers
 		(0 "F.Cu" signal)
+		(4 "In1.Cu" signal)
+		(6 "In2.Cu" signal)
 		(2 "B.Cu" signal)
 		(9 "F.Adhes" user "F.Adhesive")
 		(11 "B.Adhes" user "B.Adhesive")
@@ -34,6 +36,67 @@
 		(45 "User.4" user)
 	)
 	(setup
+		(stackup
+			(layer "F.SilkS"
+				(type "Top Silk Screen")
+			)
+			(layer "F.Paste"
+				(type "Top Solder Paste")
+			)
+			(layer "F.Mask"
+				(type "Top Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "F.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 1"
+				(type "prepreg")
+				(thickness 0.1)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "In1.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 2"
+				(type "core")
+				(thickness 1.24)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "In2.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 3"
+				(type "prepreg")
+				(thickness 0.1)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "B.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "B.Mask"
+				(type "Bottom Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "B.Paste"
+				(type "Bottom Solder Paste")
+			)
+			(layer "B.SilkS"
+				(type "Bottom Silk Screen")
+			)
+			(copper_finish "None")
+			(dielectric_constraints no)
+		)
 		(pad_to_mask_clearance 0)
 		(allow_soldermask_bridges_in_footprints no)
 		(tenting
@@ -50,6 +113,7 @@
 		)
 		(capping no)
 		(filling no)
+		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -2645,12 +2709,13 @@
 	(footprint "TCLib:R_0805"
 		(layer "F.Cu")
 		(uuid "16f83f1b-5233-4826-97f3-9fbe83406066")
-		(at 157.2 116 -90)
+		(at 175 114.2 -90)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R23"
 			(at 0 -1.65 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "d234c71d-459b-4dc9-8eaa-e3a1952d11b7")
 			(effects
 				(font
@@ -14746,6 +14811,7 @@
 		(property "Reference" "R33"
 			(at 3.4 0 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "62016353-2367-4733-9330-1b5558f8503f")
 			(effects
 				(font
@@ -18761,12 +18827,13 @@
 	(footprint "TCLib:R_0805"
 		(layer "F.Cu")
 		(uuid "7b88d3c0-8ad2-4de5-8077-9ce443178cd8")
-		(at 160.2 114.2 -90)
+		(at 178 112.4 -90)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R22"
 			(at 0 -1.65 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "3998379d-a3b3-4570-b402-29bd39a8ef2a")
 			(effects
 				(font
@@ -23714,6 +23781,7 @@
 		(property "Reference" "J1"
 			(at 0 5 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "36a1f937-a197-424a-9952-3a8f722e9951")
 			(effects
 				(font
@@ -24798,6 +24866,7 @@
 		(property "Reference" "C35"
 			(at 0 -1.65 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "21432b33-edc2-4d89-ba25-bab7cd665b9d")
 			(effects
 				(font
@@ -25228,6 +25297,7 @@
 		(property "Reference" "C36"
 			(at 0 -1.65 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "dacb4e66-c805-4e90-ab18-f6c3512828af")
 			(effects
 				(font
@@ -30146,6 +30216,7 @@
 		(property "Reference" "R15"
 			(at -2.8 0 180)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "e6532918-04aa-41dc-b5cd-d2b383a972d4")
 			(effects
 				(font
@@ -31294,6 +31365,7 @@
 		(property "Reference" "Y1"
 			(at 0 -2.5 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "1ab69b89-9401-4b47-9672-9ba96372eee3")
 			(effects
 				(font
