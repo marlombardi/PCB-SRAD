@@ -4698,12 +4698,6 @@
 		(uuid "05a6e94e-8adb-427d-850e-d59fbe4b682f")
 	)
 	(junction
-		(at 171.45 22.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "06758bd4-59fc-4c2f-b879-f3642fa73834")
-	)
-	(junction
 		(at 125.73 173.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4810,12 +4804,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ab515580-7180-45e5-ad69-a18d0b0c957c")
-	)
-	(junction
-		(at 171.45 15.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aebad3d4-cdcd-49af-95d3-bf620c47ce23")
 	)
 	(junction
 		(at 177.8 102.87)
@@ -5349,7 +5337,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 22.86) (xy 182.88 22.86)
+			(xy 160.02 22.86) (xy 182.88 22.86)
 		)
 		(stroke
 			(width 0)
@@ -5399,16 +5387,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 15.24) (xy 171.45 15.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58363e67-b84d-42f9-844d-ab7cae97678c")
-	)
-	(wire
-		(pts
 			(xy 207.01 87.63) (xy 217.17 87.63)
 		)
 		(stroke
@@ -5439,7 +5417,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 15.24) (xy 182.88 15.24)
+			(xy 160.02 15.24) (xy 182.88 15.24)
 		)
 		(stroke
 			(width 0)
@@ -5556,16 +5534,6 @@
 			(type default)
 		)
 		(uuid "71af551f-977a-4d93-bb5f-19e9ed71dd01")
-	)
-	(wire
-		(pts
-			(xy 160.02 22.86) (xy 171.45 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "722871ba-4735-4f46-8c12-6a4f0614e3c3")
 	)
 	(wire
 		(pts
@@ -10874,88 +10842,6 @@
 			(project "SRAD_Flight_Computer"
 				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/e56768db-e262-4279-bbb0-804a706930b7"
 					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "TCLib:C")
-		(at 171.45 19.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "97602b38-2317-47c2-ac59-090c956e8334")
-		(property "Reference" "C14"
-			(at 175.26 17.7799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 175.26 20.3199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TCLib:R_0805"
-			(at 154.94 15.748 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 171.45 19.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 154.178 11.176 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c25b4182-3dd6-42a5-aa3f-fec86235b063")
-		)
-		(pin "1"
-			(uuid "7d49d9d4-0004-440c-b35e-e72e35b3d793")
-		)
-		(instances
-			(project "SRAD_Flight_Computer"
-				(path "/182f0517-0485-456d-8a9e-c90e070dbbb9/e56768db-e262-4279-bbb0-804a706930b7"
-					(reference "C14")
 					(unit 1)
 				)
 			)

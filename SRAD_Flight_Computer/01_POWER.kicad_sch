@@ -7763,7 +7763,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Wago:Wago_734-162_1x02_P3.50mm_Horizontal"
+		(property "Footprint" "TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal"
 			(at 255.27 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -8262,7 +8262,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wago:Wago_734-162_1x02_P3.50mm_Horizontal"
+		(property "Footprint" "TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal"
 			(at 35.56 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -10722,7 +10722,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wago:Wago_734-162_1x02_P3.50mm_Horizontal"
+		(property "Footprint" "TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal"
 			(at 199.39 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -11050,7 +11050,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Wago:Wago_734-162_1x02_P3.50mm_Horizontal"
+		(property "Footprint" "TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal"
 			(at 257.81 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -11132,7 +11132,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Wago:Wago_734-162_1x02_P3.50mm_Horizontal"
+		(property "Footprint" "TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal"
 			(at 54.61 64.77 0)
 			(hide yes)
 			(show_name no)
