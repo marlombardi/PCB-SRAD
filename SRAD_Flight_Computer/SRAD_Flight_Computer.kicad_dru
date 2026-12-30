@@ -1,0 +1,61 @@
+(version 1)
+
+# JLCPCB limits for this board: 4 layers, FR4, 1.6 mm, 1 oz copper outside.
+# Source: https://jlcpcb.com/capabilities/pcb-capabilities (read 30 Dec 2026)
+#
+# Board Setup is already stricter than JLCPCB for these, so they are not here:
+#   copper to copper 0.15 (net class), track width 0.2, via 0.5 with 0.3 hole (no extra cost),
+#   any hole to copper 0.2, copper to board edge 0.5.
+#
+# If two rules match the same thing, KiCad uses the LAST one in this file.
+
+# --- Holes ---
+
+# JLCPCB: hole of a through-hole pad to other copper, 0.28 mm on the outer layers
+(rule "JLC pad hole to copper, outer layers"
+	(layer outer)
+	(constraint hole_clearance (min 0.28mm))
+	(condition "A.Pad_Type == 'Through-hole'"))
+
+# JLCPCB: the same, 0.30 mm on the inner layers
+(rule "JLC pad hole to copper, inner layers"
+	(layer inner)
+	(constraint hole_clearance (min 0.3mm))
+	(condition "A.Pad_Type == 'Through-hole'"))
+
+# JLCPCB: hole to hole, 0.45 mm between two pads
+(rule "JLC pad hole to pad hole"
+	(constraint hole_to_hole (min 0.45mm))
+	(condition "A.Type == 'Pad' && B.Type == 'Pad'"))
+
+# JLCPCB: copper ring around a through-hole pad, 0.15 mm minimum
+(rule "JLC pad ring"
+	(constraint annular_width (min 0.15mm))
+	(condition "A.Pad_Type == 'Through-hole'"))
+
+# JLCPCB: smallest hole without copper, 0.5 mm
+(rule "JLC smallest non-plated hole"
+	(constraint hole_size (min 0.5mm))
+	(condition "A.Pad_Type == 'NPTH, mechanical'"))
+
+# --- Silkscreen: SWITCHED OFF until the routing is finished ---
+
+# JLCPCB: letters at least 1.0 mm tall, with lines at least 0.15 mm wide.
+# The part names are 0.8 mm now. They can be printed, but may be hard to read.
+# Vias will force some names to move anyway, so fix the text last:
+# remove the # from the lines below, run the DRC, and resize or hide the names.
+#(rule "JLC silkscreen text"
+#	(constraint text_height (min 1mm))
+#	(constraint text_thickness (min 0.15mm))
+#	(severity warning)
+#	(condition "A.Layer == 'F.Silkscreen' || A.Layer == 'B.Silkscreen'"))
+
+# --- Known exception ---
+
+# The plastic pegs of USB connector J4 are 0.194 mm from its own GND pads.
+# JLCPCB asks 0.20 mm. This is the standard KiCad footprint and the pads are
+# only GND, so it is shown as a warning and not as an error.
+(rule "J4 own pegs"
+	(constraint hole_clearance (min 0.2mm))
+	(severity warning)
+	(condition "A.memberOfFootprint('J4') && B.memberOfFootprint('J4')"))
