@@ -6162,7 +6162,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_LGA:LGA-8_8x6mm_P1.27mm"
+		(property "Footprint" "Footprints:LGA-8_8x6mm_P1.27mm_MKDV4GIL"
 			(at 194.31 63.5 0)
 			(hide yes)
 			(show_name no)
